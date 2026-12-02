@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large raw datasets
+/Data/Raw/*.parquet
+
+# Processed datasets
+/Data/Processed/
+
+# Personal learning notes
+Actual_Notes.txt
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+~$*

@@ -1,0 +1,9 @@
+pickup_borough,total_trips,percentage_of_trips
+Manhattan,3180603,85.39
+Queens,344823,9.26
+Brooklyn,155668,4.18
+Bronx,36886,0.99
+Unknown,4391,0.12
+N/A,1539,0.04
+EWR,486,0.01
+Staten Island,486,0.01
