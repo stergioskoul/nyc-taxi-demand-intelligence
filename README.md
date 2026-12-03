@@ -38,7 +38,7 @@ The project consists of two main components:
 | Power BI & DAX | Interactive dashboards and business KPIs |
 | Scikit-learn | Machine learning, evaluation and hyperparameter tuning |
 | XGBoost | Hourly demand forecasting |
-| Matplotlib & Seaborn | Exploratory analysis and model visualization |
+| Matplotlib | Exploratory analysis and model visualization |
 | PyArrow | Parquet file inspection and processing |
 | Git & GitHub | Version control and project documentation |
 
@@ -46,19 +46,27 @@ The project consists of two main components:
 
 ```mermaid
 flowchart TD
-    A[NYC TLC Raw Parquet Data] --> B[Data Exploration and Quality Assessment]
-    B --> C[DuckDB and SQL Transformations]
-    C --> D[Processed and Validated Data]
-    D --> E[Business Analytics]
-    D --> F[Hourly Demand Aggregation]
-    E --> G[Power BI Data Model]
-    G --> H[Interactive Dashboards]
-    F --> I[Feature Engineering]
-    I --> J[Chronological Data Splitting]
-    J --> K[Machine Learning Models]
-    K --> L[Model Evaluation and Selection]
-    L --> M[Residual Analysis]
-    M --> N[Forecasting Dashboard]
+    A[NYC TLC Raw Parquet Data]
+
+    A --> B[January 2026 Trip Records]
+    A --> C[January 2025 - January 2026 Trip Records]
+
+    B --> D[Data Exploration and Quality Assessment]
+    D --> E[DuckDB and SQL Transformations]
+    E --> F[Processed Data with Quality Flags]
+    F --> G[Business Analytics and Aggregation]
+    G --> H[Dimensional Power BI Data Model]
+
+    C --> I[Hourly Demand Aggregation]
+    I --> J[Time Series Validation and EDA]
+    J --> K[Feature Engineering]
+    K --> L[Chronological Data Splitting]
+    L --> M[Machine Learning and Hyperparameter Tuning]
+    M --> N[Model Evaluation and Selection]
+    N --> O[Residual Analysis]
+
+    H --> P[Power BI Interactive Report]
+    O --> P
 ```
 
 ## Data Engineering and Data Quality
@@ -233,7 +241,52 @@ https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 
 Download the Yellow Taxi monthly Parquet datasets from January 2025 through January 2026 and place them in `Data/Raw/`.
 
+The taxi zone lookup table is also required for geographical analysis:
+
+https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv
+
+Save the file as `Data/Raw/taxi_zone_lookup.csv`.
+
 Large raw and processed datasets are excluded from version control. Aggregated datasets and forecasting outputs are included to facilitate exploration without downloading the complete historical dataset.
+
+### Reproducing the Analytical Pipeline
+
+Run the Python scripts from the repository root using the
+activated virtual environment.
+
+| Scripts | Purpose |
+|---|---|
+| 01–03 | Data exploration, quality assessment and anomaly investigation |
+| 04 | Generate the processed Parquet dataset |
+| 05 | Execute individual SQL analytical queries |
+| 06–07 | Export and validate Power BI analytical datasets |
+| 08–10 | Generate, validate and explore hourly demand data |
+| 11–12 | Feature engineering and chronological splitting |
+| 13–17 | Baseline models, machine learning and hyperparameter tuning |
+| 18 | Final model evaluation and model serialization |
+| 19–20 | Residual analysis and forecasting visualizations |
+
+For example:
+
+```powershell
+python Notebooks/04_create_clean_dataset.py
+python Notebooks/06_export_powerbi_data.py
+python Notebooks/07_validate_powerbi_model.py
+```
+
+The SQL runner (`05_run_sql.py`) allows individual queries
+to be executed by changing its `SQL_FILE` variable.
+
+Raw Parquet files are required to reproduce the complete
+data processing pipeline. The included aggregated datasets
+and forecasting outputs allow selected analytical and
+modeling stages to be explored independently.
+
+The project was developed and tested on Windows 11.
+Folder paths have been standardized for cross-platform
+compatibility, although execution on other operating
+systems and installation in a fresh environment have
+not been independently verified.
 
 ### Power BI
 
