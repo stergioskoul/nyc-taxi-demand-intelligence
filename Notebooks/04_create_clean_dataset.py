@@ -4,8 +4,8 @@ import duckdb
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 
-RAW_DIR = PROJECT_DIR / "data" / "raw"
-PROCESSED_DIR = PROJECT_DIR / "data" / "processed"
+RAW_DIR = PROJECT_DIR / "Data" / "Raw"
+PROCESSED_DIR = PROJECT_DIR / "Data" / "Processed"
 
 PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 

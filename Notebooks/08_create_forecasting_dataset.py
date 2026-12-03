@@ -3,8 +3,8 @@ from pathlib import Path
 import duckdb
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-RAW_DIR = PROJECT_DIR / "data" / "raw"
-OUTPUT_DIR = PROJECT_DIR / "data" / "forecasting"
+RAW_DIR = PROJECT_DIR / "Data" / "Raw"
+OUTPUT_DIR = PROJECT_DIR / "Data" / "forecasting"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 

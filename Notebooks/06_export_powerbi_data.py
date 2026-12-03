@@ -5,8 +5,8 @@ import duckdb
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 
-SQL_DIR = PROJECT_DIR / "sql"
-OUTPUT_DIR = PROJECT_DIR / "data" / "aggregated"
+SQL_DIR = PROJECT_DIR / "SQL"
+OUTPUT_DIR = PROJECT_DIR / "Data" / "aggregated"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 

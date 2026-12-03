@@ -17,7 +17,7 @@ WITH hourly_demand AS (
         COUNT(*) AS trips
 
     FROM read_parquet(
-        'data/processed/yellow_taxi_2026_01_clean.parquet'
+        'Data/Processed/yellow_taxi_2026_01_clean.parquet'
     )
 
     WHERE is_january_trip

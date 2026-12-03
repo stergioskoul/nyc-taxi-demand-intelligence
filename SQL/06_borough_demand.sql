@@ -14,11 +14,11 @@ SELECT
     ) AS percentage_of_trips
 
 FROM read_parquet(
-    'data/processed/yellow_taxi_2026_01_clean.parquet'
+    'Data/Processed/yellow_taxi_2026_01_clean.parquet'
 ) AS t
 
 LEFT JOIN read_csv_auto(
-    'data/raw/taxi_zone_lookup.csv'
+    'Data/Raw/taxi_zone_lookup.csv'
 ) AS z
 
 ON t.PULocationID = z.LocationID

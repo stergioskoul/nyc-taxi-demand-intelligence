@@ -6,7 +6,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 
 DATA_PATH = (
     PROJECT_DIR
-    / "data"
+    / "Data"
     / "forecasting"
     / "hourly_taxi_demand.csv"
 )

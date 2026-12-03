@@ -5,7 +5,7 @@ import pyarrow.parquet as pq
 
 # Project paths
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_DIR / "data" / "raw"
+DATA_DIR = PROJECT_DIR / "Data" / "Raw"
 
 taxi_path = DATA_DIR / "yellow_tripdata_2026-01.parquet"
 zones_path = DATA_DIR / "taxi_zone_lookup.csv"

@@ -18,7 +18,7 @@ SELECT
     ) AS service_zone
 
 FROM read_csv_auto(
-    'data/raw/taxi_zone_lookup.csv'
+    'Data/Raw/taxi_zone_lookup.csv'
 )
 
 ORDER BY location_id;

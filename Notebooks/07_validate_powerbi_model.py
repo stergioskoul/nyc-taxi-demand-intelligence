@@ -22,7 +22,7 @@ for table in tables:
         CREATE VIEW {table} AS
         SELECT *
         FROM read_csv_auto(
-            'data/aggregated/{table}.csv'
+            'Data/aggregated/{table}.csv'
         )
     """)
 

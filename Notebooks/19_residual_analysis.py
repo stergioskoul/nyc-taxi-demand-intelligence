@@ -5,8 +5,8 @@ import numpy as np
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 
-DATA_DIR = PROJECT_DIR / "data" / "forecasting"
-REPORTS_DIR = PROJECT_DIR / "reports" / "forecasting"
+DATA_DIR = PROJECT_DIR / "Data" / "forecasting"
+REPORTS_DIR = PROJECT_DIR / "Reports" / "forecasting"
 
 
 # 1. Load final test predictions

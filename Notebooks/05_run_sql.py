@@ -3,14 +3,14 @@ from pathlib import Path
 import duckdb
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-#SQL_FILE = PROJECT_DIR / "sql" / "01_trip_quality_summary.sql"
-#SQL_FILE = PROJECT_DIR / "sql" / "02_hourly_demand.sql"
-#SQL_FILE = PROJECT_DIR / "sql" / "03_weekday_vs_weekend.sql"
-#SQL_FILE = PROJECT_DIR / "sql" / "04_daily_demand.sql"
-#SQL_FILE = PROJECT_DIR / "sql" / "05_revenue_analysis.sql"
-#SQL_FILE = PROJECT_DIR / "sql" / "06_borough_demand.sql"
-#SQL_FILE = PROJECT_DIR / "sql" / "07_top_pickup_zones.sql"
-SQL_FILE = PROJECT_DIR / "sql" / "13_validate_operational_kpis.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "01_trip_quality_summary.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "02_hourly_demand.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "03_weekday_vs_weekend.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "04_daily_demand.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "05_revenue_analysis.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "06_borough_demand.sql"
+#SQL_FILE = PROJECT_DIR / "SQL" / "07_top_pickup_zones.sql"
+SQL_FILE = PROJECT_DIR / "SQL" / "13_validate_operational_kpis.sql"
 
 
 

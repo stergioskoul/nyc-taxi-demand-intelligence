@@ -8,12 +8,12 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 
 DATA_PATH = (
     PROJECT_DIR
-    / "data"
+    / "Data"
     / "forecasting"
     / "hourly_taxi_demand.csv"
 )
 
-OUTPUT_DIR = PROJECT_DIR / "reports" / "forecasting"
+OUTPUT_DIR = PROJECT_DIR / "Reports" / "forecasting"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 df = pd.read_csv(

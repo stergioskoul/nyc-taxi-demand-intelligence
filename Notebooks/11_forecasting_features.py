@@ -4,7 +4,7 @@ import pandas as pd
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 
-DATA_DIR = PROJECT_DIR / "data" / "forecasting"
+DATA_DIR = PROJECT_DIR / "Data" / "forecasting"
 
 INPUT_PATH = DATA_DIR / "hourly_taxi_demand.csv"
 OUTPUT_PATH = DATA_DIR / "forecasting_features.csv"

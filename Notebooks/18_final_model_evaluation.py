@@ -12,8 +12,8 @@ from xgboost import XGBRegressor
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 
-DATA_DIR = PROJECT_DIR / "data" / "forecasting"
-REPORTS_DIR = PROJECT_DIR / "reports" / "forecasting"
+DATA_DIR = PROJECT_DIR / "Data" / "forecasting"
+REPORTS_DIR = PROJECT_DIR / "Reports" / "forecasting"
 MODELS_DIR = PROJECT_DIR / "models"
 
 MODELS_DIR.mkdir(parents=True, exist_ok=True)
